@@ -3,238 +3,208 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Il Caso è Servito</title>
-<meta name="claude:search" content="Sito vetrina di Il Caso è Servito, gialli da cena da stampare e giocare tra amici. Presenta il gioco Il mistero dell'ultima portata, come si gioca, l'enigma gratuito e le domande frequenti, con pulsanti di acquisto. Fondo vinaccia, carta chiara e illustrazione di una tavola apparecchiata vista dall'alto.">
-<meta name="description" content="Gialli da cena da stampare e giocare a casa tra amici. Il mistero dell'ultima portata: 4–8 giocatori, otto indizi, nessun ruolo da recitare. PDF in italiano, subito scaricabile.">
+<title>Il Caso è Servito · Gialli da cena da stampare</title>
+<meta name="description" content="Il mistero dell'ultima portata: un giallo da cena da stampare e giocare a casa tra amici. 4–8 giocatori, otto indizi, nessun ruolo da recitare. PDF in italiano, subito scaricabile.">
+<meta property="og:title" content="Il Caso è Servito · Il mistero dell'ultima portata">
+<meta property="og:description" content="Un giallo da cena da stampare e giocare a casa tra amici.">
+<meta property="og:image" content="https://ilcasoeservito.it/img/pagina-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Special+Elite&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--wine:#5b1a2a;--wine2:#7a2638;--paper:light-dark(#fbf7f1,#1c1214);--card:light-dark(#ffffff,#26181b);--ink:light-dark(#241418,#f3e9e4);--soft:light-dark(#6d5a5e,#c9b6b3);--gold:#e7b84a;--line:light-dark(#e8dcd4,#3a2629)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--paper:#f3ecdf;--paper2:#ebe2d1;--card:#fffdf8;--ink:#1e1a17;--soft:#5e554c;--red:#8a2433;--line:#cbbfac}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0 0 .5em}
-h2{font-size:clamp(30px,4vw,44px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.55 "EB Garamond",Georgia,serif;overflow-x:clip;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit}
-img,svg{max-width:100%}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px}
-.btn.gold{background:var(--gold);color:#2a1206}
-.btn.line{border:2px solid currentColor}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+img{max-width:100%;display:block}
+.type{font-family:"Special Elite",ui-monospace,monospace}
+.hand{font-family:Caveat,cursive;color:#24324a}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0 0 .4em}
+h1{font-weight:900;font-size:clamp(44px,6.6vw,86px);letter-spacing:-.01em}
+h2{font-weight:900;font-size:clamp(32px,4vw,50px)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+.kick{font-family:"Special Elite",monospace;color:var(--red);letter-spacing:.14em;font-size:15px;text-transform:uppercase}
+.btn{display:inline-block;font-family:"Special Elite",monospace;text-transform:uppercase;letter-spacing:.1em;font-size:16px;text-decoration:none;padding:15px 24px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);transition:transform .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--red)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.stamp{display:inline-block;font-family:"Special Elite",monospace;color:var(--red);border:3px solid var(--red);padding:6px 14px;letter-spacing:.16em;transform:rotate(-7deg);opacity:.85;border-radius:4px;font-size:18px}
+.paper{background:var(--card);box-shadow:0 1px 0 rgba(0,0,0,.04),0 12px 30px -12px rgba(40,25,10,.35)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(243,236,223,.94);backdrop-filter:blur(4px);border-bottom:1px solid var(--ink)}
+header .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.brand{font-family:"Playfair Display",serif;font-weight:900;font-size:22px;text-decoration:none;margin-right:auto}
+.brand small{font-family:"Special Elite",monospace;font-weight:400;font-size:12px;color:var(--soft);letter-spacing:.12em;margin-left:10px}
+nav{display:flex;gap:20px;font-family:"Special Elite",monospace;font-size:14px;letter-spacing:.06em}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+header .btn{padding:9px 14px;font-size:13px}
+@media(max-width:860px){nav{display:none}.brand small{display:none}}
+header .btn{white-space:nowrap}
+@media(max-width:520px){.brand{font-size:19px;white-space:nowrap}header .btn{font-size:11px;padding:8px 10px}header .wrap{gap:10px}}
+
+/* hero */
+.hero{padding:70px 0 90px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .lead{font-family:"Special Elite",monospace;font-size:17px;line-height:1.75;border-left:3px solid var(--red);padding-left:18px;margin:26px 0 30px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+.facts li{font-family:"Special Elite",monospace;font-size:14px;border:1px solid var(--ink);padding:6px 12px;letter-spacing:.05em}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.pile{position:relative;aspect-ratio:4/4.4}
+.pile .photo{position:absolute;inset:0 18% 22% 0;background:#3a2a22 center/cover no-repeat;transform:rotate(-3deg);border:10px solid var(--card);box-shadow:0 18px 40px -14px rgba(30,15,5,.5)}
+.pile .sheet{position:absolute;right:0;bottom:0;width:52%;transform:rotate(5deg);border:1px solid var(--line)}
+.pile .clip{position:absolute;right:30%;bottom:58%;width:34px;height:80px;border:4px solid #8d8d8d;border-radius:18px;transform:rotate(18deg);z-index:2}
+.pile .note{position:absolute;left:-14px;bottom:4%;background:#fbf1c4;padding:14px 18px 16px;transform:rotate(-4deg);font-size:26px;line-height:1.05;max-width:250px;box-shadow:0 8px 16px -8px rgba(0,0,0,.35)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.pile{max-width:560px;margin:10px auto 0;width:100%}}
+
+/* evidence */
+.ev{padding:90px 0;border-top:1px solid var(--ink);background:var(--paper2)}
+.ev .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.ev .head p{max-width:34em;margin:0}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.item{margin:0}
+.item img{border:1px solid var(--line)}
+.item:nth-child(1) img{transform:rotate(-2deg)}.item:nth-child(2) img{transform:rotate(1.5deg)}.item:nth-child(3) img{transform:rotate(-1deg)}
+.item figcaption{margin-top:18px;font-family:"Special Elite",monospace;font-size:14px;line-height:1.5}
+.item figcaption b{color:var(--red);font-weight:400;display:block;letter-spacing:.12em}
+@media(max-width:820px){.board{grid-template-columns:minmax(0,1fr)}.item{max-width:420px;margin:0 auto}}
+
+/* how */
+.how{padding:90px 0}
+.how .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.memo{padding:38px 40px}
+.memo ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.memo li{counter-increment:s;position:relative;padding:0 0 22px 64px}
+.memo li:before{content:counter(s);position:absolute;left:0;top:-4px;width:44px;height:44px;border:2px solid var(--red);border-radius:50%;display:grid;place-items:center;font-family:"Special Elite",monospace;color:var(--red);font-size:20px}
+.memo li b{font-family:"Playfair Display",serif;font-size:22px;display:block;margin-bottom:2px}
+.get{margin-top:28px}
+.get ul{padding-left:1.1em;margin:10px 0 0}
+.get li{margin:6px 0}
+.price{display:flex;align-items:baseline;gap:14px;margin:26px 0 18px;flex-wrap:wrap}
+.price b{font-family:"Playfair Display",serif;font-size:48px;font-weight:900}
+.price span{font-family:"Special Elite",monospace;font-size:14px;color:var(--soft)}
+@media(max-width:900px){.how .wrap{grid-template-columns:1fr}.memo{padding:26px 22px}}
+
+/* free */
+.free{padding:80px 0;background:var(--ink);color:var(--paper)}
+.free .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.free .kick{color:#e9b9c0}
+.free p{color:#e6dccb;max-width:32em}
+.free .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.env{background:var(--paper);color:var(--ink);padding:30px 28px;transform:rotate(2deg);position:relative;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}
+.env:before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,transparent 49.6%,var(--line) 50%,transparent 50.4%),linear-gradient(20deg,transparent 49.6%,var(--line) 50%,transparent 50.4%);background-size:100% 55%;background-repeat:no-repeat;opacity:.9;pointer-events:none}
+.env .type{position:relative;font-size:15px;letter-spacing:.08em}
+.env .hand{position:relative;font-size:34px;margin-top:40px;text-align:center}
+@media(max-width:820px){.free .wrap{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding:90px 0}
+.faq .wrap{max-width:900px}
+details{border-bottom:1px dashed var(--ink);padding:18px 0}
+summary{cursor:pointer;font-family:"Playfair Display",serif;font-size:22px;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";font-family:"Special Elite",monospace;color:var(--red);margin-right:14px}
+details[open] summary:before{content:"–"}
+details p{margin:10px 0 0 30px;color:#3d3630}
+
+footer{border-top:1px solid var(--ink);padding:40px 0 50px;font-family:"Special Elite",monospace;font-size:14px;line-height:1.7;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer b{font-family:"Playfair Display",serif;font-size:22px;color:var(--ink);font-weight:900;display:block}
 </style>
 </head>
 <body>
+<header><div class="wrap">
+ <a class="brand" href="#top">Il Caso è Servito<small>GIALLI DA CENA</small></a>
+ <nav aria-label="Sezioni"><a href="#fascicolo">Il fascicolo</a><a href="#come">Come si gioca</a><a href="#gratis">Enigma gratis</a><a href="#domande">Domande</a></nav>
+ <a class="btn payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Acquista · 11,90 €</a>
+</div></header>
 
-<style>
-header{position:sticky;top:0;z-index:5;background:var(--wine);color:#fff}
-header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
-nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600}
-nav a{text-decoration:none;opacity:.9}
-nav a:hover{opacity:1;text-decoration:underline}
-header .btn{min-height:42px;padding:0 18px;font-size:16px}
-@media(max-width:760px){nav{display:none}}
-</style>
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top">Il Caso è Servito</a>
-    <nav aria-label="Sezioni">
-      <a href="#gioco">Il gioco</a>
-      <a href="#come">Come si gioca</a>
-      <a href="#enigma">Enigma gratis</a>
-      <a href="#domande">Domande</a>
-    </nav>
-    <a class="btn gold payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Acquista · 11,90 €</a>
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="kick">Fascicolo n. 07 · Ristorante La Cedrata</div>
+  <h1>Il mistero dell’ultima portata</h1>
+  <p class="lead">Durante la cena di presentazione sparisce dalla saletta la busta con la ricetta firmata del nuovo dolce. Il direttore vi consegna ciò che ha trovato tra sala e cucina. Avete una serata per scoprire chi l’ha presa, dove l’ha nascosta e perché.</p>
+  <ul class="facts"><li>4–8 giocatori</li><li>8 indizi</li><li>Si indaga tutti insieme</li><li>PDF da stampare</li></ul>
+  <div class="cta">
+   <a class="btn payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Apri il fascicolo · 11,90 €</a>
+   <a class="btn ghost" href="#gratis">Prova l’enigma gratis</a>
   </div>
-</header>
+ </div>
+ <div class="pile" aria-hidden="true">
+  <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1731481382640-4859340396a7?w=1100&q=75&auto=format&fit=crop')"></div>
+  <img class="sheet paper" src="img/pagina-1.jpg" alt="">
+  <div class="clip"></div>
+  <div class="note hand">Chi era in saletta alle 21:35?</div>
+ </div>
+</div></section>
 
-<style>
-.hero{background:var(--wine);color:#fff;padding-top:clamp(28px,4vw,56px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,62px)}
-.hero p.lead{font-size:clamp(18px,2vw,21px);max-width:34em;color:#f4dfe2;margin:0 0 26px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
-.chips li{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn.line{color:#fff}
-.table{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.table{max-width:520px;margin:0 auto}}
-</style>
-<section class="hero band" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Il mistero dell'ultima portata</h1>
-      <p class="lead">Durante una cena al ristorante La Cedrata sparisce la busta con la ricetta firmata dell'ultimo dolce. Il vostro tavolo ha otto indizi per scoprire chi l'ha presa, come e perché.</p>
-      <ul class="chips">
-        <li>4–8 giocatori adulti</li>
-        <li>8 indizi</li>
-        <li>Si gioca tutti insieme</li>
-        <li>PDF da stampare</li>
-      </ul>
-      <div class="cta">
-        <a class="btn gold payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Acquista il gioco · 11,90 €</a>
-        <a class="btn line" href="#enigma">Prova l'enigma gratis</a>
-      </div>
-    </div>
-    <svg class="table" viewBox="0 0 560 460" role="img" aria-label="Tavola apparecchiata vista dall'alto: piatti, bicchieri, candele, una lente d'ingrandimento e il posto vuoto della busta sparita">
-      <defs>
-        <radialGradient id="cloth" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#f7efe6"/><stop offset="1" stop-color="#e6d6c6"/></radialGradient>
-        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd88a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd88a" stop-opacity="0"/></radialGradient>
-      </defs>
-      <ellipse cx="282" cy="246" rx="262" ry="196" fill="#3d0f1a" opacity=".55"/>
-      <ellipse cx="280" cy="236" rx="260" ry="194" fill="url(#cloth)"/>
-      <ellipse cx="280" cy="236" rx="238" ry="174" fill="none" stroke="#c9a77a" stroke-width="2" stroke-dasharray="2 8"/>
-      <g id="plates">
-        <g transform="translate(280 92)"><circle r="44" fill="#fff" stroke="#d9c7b6" stroke-width="2"/><circle r="30" fill="none" stroke="#e9dccd" stroke-width="2"/><rect x="52" y="-26" width="6" height="52" rx="3" fill="#b8a898"/><rect x="-60" y="-26" width="6" height="52" rx="3" fill="#b8a898"/></g>
-        <g transform="translate(280 382)"><circle r="44" fill="#fff" stroke="#d9c7b6" stroke-width="2"/><circle r="30" fill="none" stroke="#e9dccd" stroke-width="2"/><path d="M-14 -6 q14 -18 28 0 q-14 18 -28 0z" fill="#7a2638"/><rect x="52" y="-26" width="6" height="52" rx="3" fill="#b8a898"/><rect x="-60" y="-26" width="6" height="52" rx="3" fill="#b8a898"/></g>
-        <g transform="translate(92 236)"><circle r="42" fill="#fff" stroke="#d9c7b6" stroke-width="2"/><circle r="28" fill="none" stroke="#e9dccd" stroke-width="2"/></g>
-        <g transform="translate(468 236)"><circle r="42" fill="#fff" stroke="#d9c7b6" stroke-width="2"/><circle r="28" fill="none" stroke="#e9dccd" stroke-width="2"/><path d="M-10 -10 l20 20 M10 -10 l-20 20" stroke="#c9b3a3" stroke-width="3" stroke-linecap="round"/></g>
-      </g>
-      <g fill="#ffffff" fill-opacity=".55" stroke="#bcd0d8" stroke-width="2">
-        <circle cx="340" cy="66" r="13"/><circle cx="220" cy="410" r="13"/><circle cx="118" cy="180" r="12"/><circle cx="444" cy="296" r="12"/>
-      </g>
-      <circle cx="200" cy="236" r="46" fill="url(#glow)"/><circle cx="360" cy="236" r="46" fill="url(#glow)"/>
-      <circle cx="200" cy="236" r="11" fill="#fffaf0" stroke="#d4b98a" stroke-width="2"/><circle cx="200" cy="236" r="4" fill="#e7b84a"/>
-      <circle cx="360" cy="236" r="11" fill="#fffaf0" stroke="#d4b98a" stroke-width="2"/><circle cx="360" cy="236" r="4" fill="#e7b84a"/>
-      <g transform="translate(280 236)">
-        <rect x="-52" y="-34" width="104" height="68" rx="4" fill="none" stroke="#7a2638" stroke-width="3" stroke-dasharray="7 6"/>
-        <text y="6" text-anchor="middle" font-family="Karla,sans-serif" font-size="15" font-weight="700" fill="#7a2638">la busta?</text>
-      </g>
-      <g transform="translate(378 150) rotate(-18)">
-        <rect x="-38" y="-26" width="76" height="52" rx="3" fill="#fffdf8" stroke="#cdb9a6" stroke-width="2"/>
-        <path d="M-30 -14h46M-30 -4h60M-30 6h38M-30 16h52" stroke="#a89382" stroke-width="2.5" stroke-linecap="round"/>
-        <text x="-30" y="-30" font-family="Karla,sans-serif" font-size="12" font-weight="700" fill="#7a2638">indizio 03</text>
-      </g>
-      <g transform="translate(176 330) rotate(12)">
-        <rect x="-34" y="-22" width="68" height="44" rx="3" fill="#fffdf8" stroke="#cdb9a6" stroke-width="2"/>
-        <path d="M-26 -10h40M-26 0h52M-26 10h30" stroke="#a89382" stroke-width="2.5" stroke-linecap="round"/>
-      </g>
-      <g transform="translate(150 120) rotate(-35)">
-        <circle r="30" fill="#ffffff" fill-opacity=".35" stroke="#2a1206" stroke-width="7"/>
-        <circle r="30" fill="none" stroke="#e7b84a" stroke-width="2.5"/>
-        <rect x="-6" y="34" width="12" height="54" rx="5" fill="#2a1206"/>
-      </g>
-    </svg>
+<section class="ev" id="fascicolo"><div class="wrap">
+ <div class="head">
+  <div><div class="kick">I reperti</div><h2>Cosa trovate nel fascicolo</h2></div>
+  <p>Sette pagine A4 con otto indizi da toccare: il menù della serata, lo scontrino della cucina, il registro di sala, una nota scritta a mano, la mappa dei nascondigli. In più, una guida di tre pagine con aiuti graduati e soluzione.</p>
+ </div>
+ <div class="board">
+  <figure class="item"><img class="paper" src="img/pagina-3.jpg" alt="Pagina del gioco con il menù della presentazione e lo scontrino dei tagliandi della cucina" loading="lazy"><figcaption><b>REPERTI 01–02</b>Il menù approvato e i tagliandi della cucina</figcaption></figure>
+  <figure class="item"><img class="paper" src="img/pagina-5.jpg" alt="Pagina del gioco con il retro del conto timbrato e la mappa dei nascondigli" loading="lazy"><figcaption><b>REPERTI 05–06</b>Il retro del conto e la mappa dei nascondigli</figcaption></figure>
+  <figure class="item"><img class="paper" src="img/pagina-6.jpg" alt="Pagina del gioco con una nota scritta a mano e tre etichette di fascicoli in codice" loading="lazy"><figcaption><b>REPERTI 07–08</b>La nota di chi ha preso la busta e il messaggio in codice</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="how" id="come"><div class="wrap">
+ <div>
+  <div class="kick">Promemoria</div>
+  <h2>Come si gioca</h2>
+  <p>Niente ruoli da recitare né costumi. Tutto il tavolo indaga insieme, confronta le prove e compila un solo verbale. Chi prepara la serata può giocare come gli altri.</p>
+  <div class="get">
+   <div class="price"><b>11,90 €</b><span>IVA INCLUSA · DOWNLOAD IMMEDIATO</span></div>
+   <a class="btn payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Acquista il gioco</a>
+   <ul>
+    <li>Fascicolo giocatori, 7 pagine A4</li>
+    <li>Guida per la serata, 3 pagine con aiuti e soluzione</li>
+    <li>Stampabile anche in bianco e nero. Serve solo una penna</li>
+   </ul>
   </div>
-</section>
+ </div>
+ <div class="memo paper">
+  <ol>
+   <li><b>Scaricate e stampate</b>Subito dopo l’acquisto ricevete i due PDF. Stampate il fascicolo in A4.</li>
+   <li><b>Separate i fascicoli</b>Pila Servizio, pila Archivio e verbale sul tavolo. La soluzione resta chiusa.</li>
+   <li><b>Indagate insieme</b>Prima l’orario e la persona, poi il nascondiglio e il motivo.</li>
+   <li><b>Chiudete il verbale</b>Quattro risposte e una prova. Poi leggete la soluzione e l’epilogo.</li>
+  </ol>
+ </div>
+</div></section>
 
-<style>
-.story .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px)}
-.story p{max-width:36em}
-.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
-.box h3{font-size:24px}
-.box ul{margin:0;padding-left:1.2em}
-.box li{margin:.45em 0}
-.price{display:flex;align-items:baseline;gap:10px;margin:18px 0 14px}
-.price b{font-family:Fraunces,Georgia,serif;font-size:40px;color:var(--wine2)}
-:root[data-theme=dark] .price b{color:var(--gold)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .price b{color:var(--gold)}}
-.note{font-size:14px;color:var(--soft)}
-@media(max-width:820px){.story .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="story band" id="gioco">
-  <div class="wrap">
-    <div>
-      <h2>Una cena, una ricetta sparita, un tavolo di investigatori</h2>
-      <p>Il mistero dell'ultima portata è un gioco investigativo cooperativo in italiano. Non ci sono ruoli da recitare né colpevoli da interpretare: tutto il tavolo indaga insieme, confronta le prove, ricostruisce i passaggi degli invitati, segue la mappa e decifra il movente.</p>
-      <p>Alla fine si compila il verbale con orario, responsabile, nascondiglio e motivo. Poi si legge la soluzione e si scopre chi ci aveva visto giusto.</p>
-      <p>Non serve un organizzatore esterno: chi prepara la serata tiene da parte la guida con la soluzione e gioca come tutti gli altri.</p>
-    </div>
-    <aside class="box">
-      <h3>Cosa ricevi</h3>
-      <ul>
-        <li>Fascicolo giocatori A4 di 7 pagine: storia, regole, otto indizi e verbale finale</li>
-        <li>Guida A4 di 3 pagine: preparazione, suggerimenti graduati, soluzione ed epilogo</li>
-        <li>Stampabile anche in bianco e nero</li>
-      </ul>
-      <div class="price"><b>11,90 €</b><span>IVA inclusa · download immediato</span></div>
-      <a class="btn gold payhip-buy-button" data-theme="none" data-product="T9siv" href="https://negozio.ilcasoeservito.it/b/T9siv">Acquista il gioco</a>
-      <p class="note">Ti servono solo una stampante e una penna. Buste e timer sono facoltativi.</p>
-    </aside>
-  </div>
-</section>
+<section class="free" id="gratis"><div class="wrap">
+ <div>
+  <div class="kick">Prima di comprare</div>
+  <h2>Prova gratis: Il segnaposto sparito</h2>
+  <p>Quattro comande fuori ordine e un segnaposto da ritrovare. Un mini enigma breve e indipendente, con soluzione nella seconda pagina. Basta carta e penna.</p>
+  <a class="btn" href="https://negozio.ilcasoeservito.it/b/14rKz">Scarica l’enigma gratuito</a>
+ </div>
+ <div class="env"><div class="type">AL TAVOLO 4 · RISERVATO</div><div class="hand">aprire dopo l’antipasto</div></div>
+</div></section>
 
-<style>
-.how{background:var(--card);border-block:1px solid var(--line)}
-.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
-.steps li{counter-increment:s;padding-top:58px;position:relative}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:700 20px Fraunces,Georgia,serif}
-.steps b{display:block;font-size:19px;margin-bottom:4px}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="how band" id="come">
-  <div class="wrap">
-    <h2>Come si gioca</h2>
-    <ol class="steps">
-      <li><b>Scarica e stampa</b>Subito dopo l'acquisto ricevi i due PDF. Stampa il fascicolo dei giocatori in A4.</li>
-      <li><b>Apparecchia il caso</b>Chi organizza legge la guida, prepara gli indizi e tiene da parte la soluzione.</li>
-      <li><b>Indagate insieme</b>Leggete la storia, aprite gli indizi nell'ordine indicato e confrontate le prove.</li>
-      <li><b>Chiudete il verbale</b>Scrivete orario, responsabile, nascondiglio e movente. Poi leggete la soluzione.</li>
-    </ol>
-  </div>
-</section>
+<section class="faq" id="domande"><div class="wrap">
+ <div class="kick">Domande frequenti</div>
+ <h2>Prima di apparecchiare</h2>
+ <details><summary>Quante persone servono?</summary><p>Il gioco è pensato per 4–8 adulti. Tutti giocano insieme, senza squadre e senza ruoli assegnati.</p></details>
+ <details><summary>Serve qualcuno che faccia da organizzatore?</summary><p>Basta che una persona legga la prima pagina della guida e prepari i fascicoli. Durante la partita può giocare come gli altri; la guida contiene suggerimenti graduati se il tavolo si blocca.</p></details>
+ <details><summary>Come ricevo il gioco?</summary><p>Dopo il pagamento si apre la pagina di download e ricevete anche un’email con il link. Sono due file PDF in formato A4.</p></details>
+ <details><summary>Posso stampare in bianco e nero?</summary><p>Sì, tutte le pagine funzionano anche in scala di grigi.</p></details>
+ <details><summary>Come posso pagare?</summary><p>Con carta o Google Pay, tramite il checkout sicuro del negozio. Il prezzo di 11,90 € è IVA inclusa.</p></details>
+ <details><summary>Il gioco è in italiano?</summary><p>Sì, testi, indizi e guida sono interamente in italiano.</p></details>
+</div></section>
+</main>
 
-<style>
-.free{background:var(--wine2);color:#fff}
-.free .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:28px;align-items:center}
-.free p{color:#f6e3e6;max-width:38em;margin:0}
-.free .btn{background:#fff;color:var(--wine)}
-@media(max-width:760px){.free .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="free band" id="enigma">
-  <div class="wrap">
-    <div>
-      <h2>Prima di comprare, prova un mini enigma gratis</h2>
-      <p>Il segnaposto sparito: quattro comande fuori ordine e un segnaposto da ritrovare. Un caso breve e indipendente, con enigma a pagina 1 e soluzione a pagina 2. Basta carta e penna.</p>
-    </div>
-    <a class="btn" href="https://negozio.ilcasoeservito.it/b/14rKz">Scarica l'enigma gratuito</a>
-  </div>
-</section>
-
-<style>
-.faq .wrap{max-width:860px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px;list-style-position:outside}
-details p{margin:10px 0 0;color:var(--soft)}
-</style>
-<section class="faq band" id="domande">
-  <div class="wrap">
-    <h2>Domande frequenti</h2>
-    <details><summary>Quante persone servono?</summary><p>Il gioco è pensato per 4–8 adulti. Tutti giocano insieme, senza squadre e senza ruoli assegnati.</p></details>
-    <details><summary>Serve qualcuno che faccia da organizzatore?</summary><p>Basta che una persona legga la guida prima della serata e prepari gli indizi. Durante la partita gioca come gli altri; la guida contiene anche suggerimenti graduati se il tavolo si blocca.</p></details>
-    <details><summary>Come ricevo il gioco?</summary><p>Dopo il pagamento si apre la pagina di download e ricevi anche un'email con il link. Sono due file PDF in formato A4.</p></details>
-    <details><summary>Posso stampare in bianco e nero?</summary><p>Sì, il gioco è adatto anche alla stampa in scala di grigi.</p></details>
-    <details><summary>Come posso pagare?</summary><p>Con carta di pagamento, tramite il checkout sicuro di Payhip. Il prezzo di 11,90 € è IVA inclusa.</p></details>
-    <details><summary>Il gioco è in italiano?</summary><p>Sì, testi, indizi e guida sono interamente in italiano.</p></details>
-  </div>
-</section>
-
-<style>
-footer{background:var(--wine);color:#f1dfe2;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
-footer b{font-family:Fraunces,Georgia,serif;font-size:20px;color:#fff;display:block;margin-bottom:4px}
-footer p{margin:0 0 6px}
-</style>
-<footer class="band">
-  <div class="wrap">
-    <div>
-      <b>Il Caso è Servito</b>
-      <p>Gialli da cena da stampare e giocare tra amici.</p>
-      <p>Il gioco è stato sviluppato con l'ausilio di strumenti di intelligenza artificiale.</p>
-    </div>
-    <div>
-      <p>Contatti: info@ilcasoeservito.it</p>
-      <p><a href="https://negozio.ilcasoeservito.it">Negozio</a> · pagamenti e consegna tramite Payhip</p>
-      <p>Venditore: impresa individuale · Via Monti 1, 35125 Padova<br>P.IVA 05608600283 · REA PD-480689</p>
-    </div>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+ <div><b>Il Caso è Servito</b>Gialli da cena da stampare e giocare tra amici.<br>Il gioco è stato sviluppato con l’ausilio di strumenti di intelligenza artificiale.</div>
+ <div>Contatti: info@ilcasoeservito.it<br><a href="https://negozio.ilcasoeservito.it">Negozio</a> · pagamenti e consegna tramite Payhip<br>Venditore: impresa individuale · Via Monti 1, 35125 Padova<br>P.IVA 05608600283 · REA PD-480689<br>Foto: Mounish Raja su Unsplash</div>
+</div></footer>
 <script src="https://payhip.com/payhip.js"></script>
 </body>
 </html>
