@@ -14,7 +14,7 @@
 <style>
 :root{--paper:#f3ecdf;--paper2:#ebe2d1;--card:#fffdf8;--ink:#1e1a17;--soft:#5e554c;--red:#8a2433;--line:#cbbfac}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.55 "EB Garamond",Georgia,serif;overflow-x:clip;
  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit}
@@ -36,15 +36,15 @@ h2{font-weight:900;font-size:clamp(32px,4vw,50px)}
 
 /* header */
 header{position:sticky;top:0;z-index:10;background:rgba(243,236,223,.94);backdrop-filter:blur(4px);border-bottom:1px solid var(--ink)}
-header .wrap{display:flex;align-items:center;gap:22px;height:64px}
-.brand{font-family:"Playfair Display",serif;font-weight:900;font-size:22px;text-decoration:none;margin-right:auto}
+header .wrap{display:flex;align-items:center;gap:22px;height:76px}
+.brand{font-family:"Playfair Display",serif;font-weight:900;font-size:31px;letter-spacing:-.01em;text-decoration:none;margin-right:auto;line-height:1}
 .brand small{font-family:"Special Elite",monospace;font-weight:400;font-size:12px;color:var(--soft);letter-spacing:.12em;margin-left:10px}
 nav{display:flex;gap:20px;font-family:"Special Elite",monospace;font-size:14px;letter-spacing:.06em}
 nav a{text-decoration:none}nav a:hover{text-decoration:underline}
 header .btn{padding:9px 14px;font-size:13px}
 @media(max-width:860px){nav{display:none}.brand small{display:none}}
 header .btn{white-space:nowrap}
-@media(max-width:520px){.brand{font-size:19px;white-space:nowrap}header .btn{font-size:11px;padding:8px 10px}header .wrap{gap:10px}}
+@media(max-width:520px){.brand{font-size:21px;white-space:nowrap}header .btn{font-size:11px;padding:8px 10px}header .wrap{gap:10px}}
 
 /* hero */
 .hero{padding:70px 0 90px}
@@ -125,7 +125,7 @@ footer b{font-family:"Playfair Display",serif;font-size:22px;color:var(--ink);fo
 <main id="top">
 <section class="hero"><div class="wrap">
  <div>
-  <div class="kick">Fascicolo n. 07 · Ristorante La Cedrata</div>
+  <div class="kick">Il Caso è Servito presenta · fascicolo n. 07</div>
   <h1>Il mistero dell’ultima portata</h1>
   <p class="lead">Durante la cena di presentazione sparisce dalla saletta la busta con la ricetta firmata del nuovo dolce. Il direttore vi consegna ciò che ha trovato tra sala e cucina. Avete una serata per scoprire chi l’ha presa, dove l’ha nascosta e perché.</p>
   <ul class="facts"><li>4–8 giocatori</li><li>8 indizi</li><li>Si indaga tutti insieme</li><li>PDF da stampare</li></ul>
